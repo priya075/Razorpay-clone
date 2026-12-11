@@ -7,13 +7,13 @@
     <link rel="stylesheet" href="main.css">
 </head>
 <body>
-    <nav class="bg-blue-900">
-            <div class="flex relative w-1080px mx-auto items-center justify-between">
+    <nav class="bg-blue-950 w-full">
+            <div class="flex relative max-w-[1200px] w-full mx-auto items-center justify-between">
                 <a href="/" class="cursor-pointer pr-4 py-7">
                     <img src="./images/razorpay-logo.svg" alt="logo" width="125px" height="30px"/>
                 </a>
 
-                <ul class="flex justify-center">
+                <ul class="flex items-center justify-center space-x-6">
                     <li class=" text-white py-7 hover:text-blue-200 group transition-all duration-200 relative cursor-pointer group">
                         <a href="#" >Payments</a>
                         <div class="absolute bottom-0 w-full h-1 bg-blue-400 hidden group-hover:block"></div>
@@ -39,7 +39,36 @@
                         <div class="absolute bottom-0 w-full h-1 bg-blue-400 hidden group-hover:block"></div>
                     </li>
                 </ul>
+
+                <div class="flex space-x-6 ">
+                    <img src="./images/flag.png" width="20px" class="mx-2"  />
+                    <button class="text-white py-2 px-5 border-blue-300 border-2 rounded text-sm font-bold">
+                        Log in
+                    </button>
+                    <button class="bg-white text-blue-500 py-2 px-5 flex gap-2 rounded-sm border-2 hover:text-blue-600 transition-all duration-200 font-bold">
+                        Sign up
+                        <img src="./images/right.png" height="8px" width="13px"/>
+                    </button>
+                </div>
             </div>
     </nav>
+    <div class="w-full bg-blue-950 text-white">  
+        <div class="flex max-w-[1200px] mx-auto">
+            <div class="space-y-5">
+                <h1 class="font-bold text-4xl leading-10">Power your finance, grow your business</h1>
+                <div class="w-6 h-1 bg-green-300"></div>
+                <p>Accept payments from customers, Automate payouts to vendors & employees. Never run out of working capital.</p>
+                <button class="bg-blue-500 border-2 rounded-md border-blue-500 px-4 py-3 font-bold">
+                    Sign Up Now
+                </button>
+            </div>
+            <div class="w-3/3">
+                <img src="./images/hereimg.png" alt="hero_img" >
+            </div>
+        </div>
+        <div>
+            <img />
+        </div>
+    </div>
 </body>
 </html>
