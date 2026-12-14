@@ -5,8 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Razorpay clone</title>
     <link rel="stylesheet" href="main.css">
+    <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
+    <!-- NAV BAR -->
     <nav class="bg-deepBlue w-full">
             <div class="flex relative max-w-[1200px] w-full mx-auto items-center justify-between">
                 <a href="/" class="cursor-pointer pr-4 py-7">
@@ -52,7 +54,8 @@
                 </div>
             </div>
     </nav>
-    <div class="w-full  bg-deepBlue text-white">  
+    <!-- INRO -->
+    <div class="w-full bg-deepBlue text-white">  
         <div class="flex w-full max-w-[1100px] mx-auto justify-between items-center">
             <div class="space-y-8 p-2">
                 <h1 class="font-bold text-4xl leading-tight">Power your finance, grow your business</h1>
@@ -66,9 +69,403 @@
                 <img src="./images/hereimg.png" alt="hero_img" >
             </div>
         </div>
-        <div class="w-full">
-            <img src="./images/banner.png" class="w-full block"/>
+        <div class="w-full bg-white">
+            <img src="./images/razorpay-banner-seam-fixed.png" class="w-full block"/>
         </div>
     </div>
+
+    <!-- QUALITIES -->
+    <section class="relative overflow-hidden  mt-6">
+        <img src="./images/img2-sec2.png" alt="dotted" height="150px" width="250px" class="absolute -top-[8rem] left-[10rem] inline-block" >
+        <img src="./images/img2-sec2.png" alt="dotted" class="absolute top-[3rem] right-0  inline-block" height="150px" width="250px" >
+        <div class="relative w-[1000px] mx-auto">
+            <h1 class="font-extrabold text-2xl mb-3 leading-[1]  text-center">Accept Payments with Razorpay Payment Suite</h1>
+            <div class="w-6 h-1 bg-green-300 mx-auto mb-8"></div>
+            <div class="flex border-2 border-gray-200 w-full min-h-[450px] bg-white rounded-md relative ">
+                <!-- left side -->
+                <div class="flex flex-col gap-12 p-5 rounded-md justify-between relative">
+                    <h3 class="font-bold text-[28px] leading-10 max-w-[500px]">Supercharge your business with the all-powerful
+                        <span class="text-blue-600">Payment Gateway</span>
+                    </h3>
+                    <ul class="flex flex-col gap-2 text-left">
+                        <li class="flex gap-1">
+                            <i data-feather="check" class="text-greenLight"></i>
+                            <span>100+ Payment Methods</span>
+                        </li>
+                        <li class="flex gap-1">
+                            <i data-feather="check" class="text-greenLight"></i>
+                            <span>Industry Leading Success Rate</span>
+                        </li>
+                        <li class="flex gap-1">
+                            <i data-feather="check" class="text-greenLight"></i>
+                            <span>Superior Checkout Experience</span>
+                        </li>
+                        <li class="flex gap-1">
+                            <i data-feather="check" class="text-greenLight"></i>
+                            <span>Easy to integrate</span>
+                        </li>
+                        <li class="flex gap-1">
+                            <i data-feather="check" class="text-greenLight"></i>
+                            <span>Instant Settlements from day 1</span>
+                        </li>
+                        <li class="flex gap-1">
+                            <i data-feather="check" class="text-greenLight"></i>
+                            <span>In-depth Reporting and Insights</span>
+                        </li>
+                    </ul>
+                    <div class="flex gap-8">
+                        <button class="flex gap-2 bg-blue-400 border-blue-400 border-2 rounded-md px-4 py-3 font-bold hover:bg-blue-500 hover:border-blue-500 transition-all duration-200 text-white items-center">
+                            Sign up Now
+                            <i data-feather="arrow-right" class="w-5 h-5 text-white"></i>
+                        </button>
+                        <div class="flex items-center cursor-pointer ">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- right side -->
+
+                <img src="./images/gateway.png" alt="pgateway" class="max-w-[550px] right-0 bottom-0">
+
+            </div>
+        </div>
+
+        <!-- FACILITIES -->
+        <section>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-5xl mx-auto p-7">
+                <!-- box 1 -->
+                <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200">
+                    <img src="./images/payment-links.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                    
+                    <!--box shape-->
+                    <svg
+                    viewBox="0 0 349.325 225"
+                    xmlns="http://www.w3.org/2000/svg"
+                    preserveAspectRatio="none"
+                    class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                    style="stroke-opacity: 0.15"
+                    >
+                    <path
+                        fill="none"
+                        vector-effect="non-scaling-stroke"
+                        d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                    ></path>
+                    </svg>
+                    <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                        <h3 class="font-bold text-xl text-deepBlueHead">Payment Links</h3>
+                        <p class="text-gray-400 font-bold">Share payment link via an email, SMS, messenger, chatbot etc. and get paid immediately.</p>
+                        <div class="flex items-center cursor-pointer ">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- box 2 -->
+                <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                    <img src="./images/payment-pages.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                    
+                    <!--box shape-->
+                    <svg
+                        viewBox="0 0 349.325 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            fill="none"
+                            vector-effect="non-scaling-stroke"
+                            d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                        ></path>
+                    </svg>
+                    <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                        <h3 class="font-bold text-xl text-deepBlueHead">Payment Pages</h3>
+                        <p class="text-gray-400 font-bold">Take your store online instantly with zero coding. Accept international & domestic payments</p>
+                        <div class="flex items-center cursor-pointer ">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>    
+
+                <!-- box 3 -->
+                <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                    <img src="./images/payment-buttons.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                    
+                    <!--box shape-->
+                    <svg
+                        viewBox="0 0 349.325 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            fill="none"
+                            vector-effect="non-scaling-stroke"
+                            d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                        ></path>
+                    </svg>
+                    <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                        <h3 class="font-bold text-xl text-deepBlueHead">Payment Buttons</h3>
+                        <p class="text-gray-400 font-bold">Create, Copy & Collect With Payment Button. Collect one time or subscription payments & more.</p>
+                        <div class="flex items-center cursor-pointer ">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- box 4 -->
+                <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                    <img src="./images/smart-collect.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                    
+                    <!--box shape-->
+                    <svg
+                        viewBox="0 0 349.325 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            fill="none"
+                            vector-effect="non-scaling-stroke"
+                            d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                        ></path>
+                    </svg>
+                    <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                        <h3 class="font-bold text-xl text-deepBlueHead">Smart Collect</h3>
+                        <p class="text-gray-400 font-bold">Automatically reconcile incoming NEFT, RTGS, IMPS, UPI payments using Virtual Accounts & UPI-IDs</p>
+                        <div class="flex items-center cursor-pointer ">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- box 5 -->
+                <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                    <img src="./images/subscriptions.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                    
+                    <!--box shape-->
+                    <svg
+                        viewBox="0 0 349.325 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            fill="none"
+                            vector-effect="non-scaling-stroke"
+                            d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                        ></path>
+                    </svg>
+                    <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                        <h3 class="font-bold text-xl text-deepBlueHead">Subscriptions</h3>
+                        <p class="text-gray-400 font-bold">Subscription plans with automated recurring transactions on various payment modes.</p>
+                        <div class="flex items-center cursor-pointer ">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- box 6 -->
+                <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                    <img src="./images/route.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                    
+                    <!--box shape-->
+                    <svg
+                        viewBox="0 0 349.325 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            fill="none"
+                            vector-effect="non-scaling-stroke"
+                            d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                        ></path>
+                    </svg>
+                    <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                        <h3 class="font-bold text-xl text-deepBlueHead">Route</h3>
+                        <p class="text-gray-400 font-bold">Split incoming payments automatically to vendor's accounts, manage marketplace money flow...</p>
+                        <div class="flex items-center cursor-pointer Route">
+                            <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                            <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+    </section>
+
+    <!-- ACCOUNTS IMP -->
+    <section class="relative">
+        <div class="relative">
+            <img src="./images/banking-bg.png" alt="banking" class="absolute h-[130%] z-0 "/>
+
+            <!-- main feature box part1 -->
+            <div class="relative w-[1000px] mx-auto pt-44">
+                <h1 class="font-bold text-2xl mb-3 leading-[1] text-center text-white">Explore Razorpay Business Banking</h1>
+                <div class="w-6 h-1 bg-green-300 mx-auto mb-8"></div>
+                <div class="flex border-2 border-gray-700 w-full min-h-[400px] bg-deepBlue rounded-md relative text-white">
+                    <!-- left side -->
+                    <div class="flex flex-col gap-2 p-7 rounded-md justify-between relative">
+                        <h3 class="font-bold text-[28px] leading-8 max-w-[500px]">Manage your company's finances with
+                        <a href="/" class="cursor-pointer pr-2 py-5 inline-block align-middle">
+                            <img src="./images/razorpay-logo.svg" alt="logo" width="125px" height="30px"/>
+                        </a><span class="text-green-200">Business Banking</span>
+                        </h3>
+                        <ul class="flex flex-col gap-2 text-left">
+                            <li class="flex gap-1">
+                                <i data-feather="check" class="text-greenLight"></i>
+                                <span>Open a fully digital current account</span>
+                            </li>
+                            <li class="flex gap-1">
+                                <i data-feather="check" class="text-greenLight"></i>
+                                <span>Automate payables & compliment payments</span>
+                            </li>
+                            <li class="flex gap-1">
+                                <i data-feather="check" class="text-greenLight"></i>
+                                <span>Simplify and track spends with Corporate cards</span>
+                            </li>
+                            <li class="flex gap-1">
+                                <i data-feather="check" class="text-greenLight"></i>
+                                <span>View financial insights at a glance</span>
+                            </li>
+                        </ul>
+                        <div class="flex gap-8 pb-4">
+                            <button class="flex gap-2 bg-blue-400 border-blue-400 border-2 rounded-md px-4 py-3 font-bold hover:bg-blue-500 hover:border-blue-500 transition-all duration-200 text-white items-center">
+                                Sign up
+                                <i data-feather="arrow-right" class="w-5 h-5 text-white"></i>
+                            </button>
+                            <div class="flex items-center cursor-pointer ">
+                                <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                                <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- right side -->
+
+                    <img src="./images/banking-illustration-crop.png" alt="pgateway" class=" right-0  bottom-0 max-w-[480px] w-full">
+
+                </div>
+
+            <!-- box part2 -->
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-5xl mx-auto p-7">
+                    <!-- box 1 -->
+                    <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200">
+                        <img src="./images/payment-links.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                        
+                        <!--box shape-->
+                        <svg
+                        viewBox="0 0 349.325 225"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                        class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                        style="stroke-opacity: 0.15"
+                        >
+                        <path
+                            fill="none"
+                            vector-effect="non-scaling-stroke"
+                            d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                        ></path>
+                        </svg>
+                        <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                            <h3 class="font-bold text-xl text-white">Payment Links</h3>
+                            <p class="text-gray-400 font-bold">Share payment link via an email, SMS, messenger, chatbot etc. and get paid immediately.</p>
+                            <div class="flex items-center cursor-pointer ">
+                                <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                                <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- box 2 -->
+                    <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                        <img src="./images/payment-pages.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                        
+                        <!--box shape-->
+                        <svg
+                            viewBox="0 0 349.325 225"
+                            xmlns="http://www.w3.org/2000/svg"
+                            preserveAspectRatio="none"
+                            class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                            style="stroke-opacity: 0.15"
+                            >
+                            <path
+                                fill="none"
+                                vector-effect="non-scaling-stroke"
+                                d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                            ></path>
+                        </svg>
+                        <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                            <h3 class="font-bold text-xl text-white">Payment Pages</h3>
+                            <p class="text-gray-400 font-bold">Take your store online instantly with zero coding. Accept international & domestic payments</p>
+                            <div class="flex items-center cursor-pointer ">
+                                <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                                <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>    
+
+                    <!-- box 3 -->
+                    <div class="relative group p-2 w-full cursor-pointer min-h-[15rem] hover:shadow-md transition-all duration-200 ">
+                        <img src="./images/payment-buttons.svg" alt="" class="absolute -right-2 top-1 h-12 group-hover:opacity-60 transition-all duration-200">
+                        
+                        <!--box shape-->
+                        <svg
+                            viewBox="0 0 349.325 225"
+                            xmlns="http://www.w3.org/2000/svg"
+                            preserveAspectRatio="none"
+                            class="stroke-1 stroke-[#818597] h-full w-full absolute inset-0 z-[90]  pointer-events-none transition-all duration-300"
+                            style="stroke-opacity: 0.15"
+                            >
+                            <path
+                                fill="none"
+                                vector-effect="non-scaling-stroke"
+                                d="M12 1H290L348 59V213Q348 224 337 224H12Q1 224 1 213V12Q1 1 12 1Z"
+                            ></path>
+                        </svg>
+                        <div class="z-[100] flex flex-col absolute w-full h-full justify-evenly pl-4 pr-9 py-5">
+                            <h3 class="font-bold text-xl text-white">Payment Buttons</h3>
+                            <p class="text-gray-400 font-bold">Create, Copy & Collect With Payment Button. Collect one time or subscription payments & more.</p>
+                            <div class="flex items-center cursor-pointer ">
+                                <a href="#" class="text-blue-500 font-bold hover:text-grayBlue transition-all duration-200">Know More</a>
+                                <i data-feather="chevron-right" class="w-5 h-5 text-blue-500 hover:text-grayBlue transition-all duration-200"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- part3 -->
+                <div class="text-white py-10 px-10 border-2 border-gray-700 text-xl flex justify-center items-center gap-4">
+                    <p class="align-middle">Check out the live demo to learn how RazorpayX works. No sign-up required!</p>
+                    <button class="flex gap-2 bg-blue-400 border-blue-400 border-2 rounded-md px-4 py-3 font-bold hover:bg-blue-500 hover:border-blue-500 transition-all duration-200 text-white items-center">
+                        Sign up
+                        <i data-feather="arrow-right" class="w-5 h-5 text-white"></i>
+                    </button>
+
+                </div>
+            </div>
+        </div>  <!--Real main div-->
+
+    </section>
+    
+    <script>
+        feather.replace();
+    </script>
+
 </body>
 </html>
