@@ -10,6 +10,7 @@
         .moveImage{
             animation: 10s infinite linear moveImages;
         }
+        
 
         @keyframes moveImages{
             0%{
@@ -674,9 +675,9 @@
                     <div>
                         <img src="./images/person.png" alt="person" class="rounded-md">
                     </div>
-                    <div class="w-80 pt-12">
-                        <img src="./images/quote.png" alt="quotes">
-                        <h3 class="text-2xl">Readymade Closed Wallet Solution For Quick Refunds</h3>
+                    <div class="w-80 pt-12 relative">
+                        <img src="./images/quote.png" alt="quotes" class="absolute -left-[0.7rem] top-[1.5rem]">
+                        <h3 class="text-2xl font-extralight">Readymade Closed Wallet Solution For Quick Refunds</h3>
                         <a href="#">Learn More</a>
                         <h3 class="font-bold text-xl">Lorem Ipsum</h3>
                         <p class="font-bold">CEO, XYZ Engineering Company</p>
@@ -691,8 +692,120 @@
                     </div>
                 </button>
             </div>
+
+            <div class="flex mx-auto space-x-2 justify-center">
+                <div class="h-[10px] w-[10px] bg-gray-300 rounded-full"></div>
+                <div class="h-[10px] w-[10px] bg-lightBlue rounded-full"></div>
+                <div class="h-[10px] w-[10px] bg-gray-300 rounded-full"></div>
+                <div class="h-[10px] w-[10px] bg-gray-300 rounded-full"></div>
+                <div class="h-[10px] w-[10px] bg-gray-300 rounded-full"></div>
+                <div class="h-[10px] w-[10px] bg-gray-300 rounded-full"></div>
+            </div>
         </div>
     </section>
+
+    <!-- SIGN UP -->
+     <section class="w-full bg-[url(/images/cta-bg.png)] bg-no-repeat bg-[length:100%_100%] relative mt-9 pb-10 min-h-[500px]">
+        <div class="relative max-w-[1000px] mx-auto pt-28 flex justify-between items-start">
+            <!-- left -->
+            <div class="w-full max-w-2xl space-y-6">
+                <h1 class="font-bold text-2xl mb-3 leading-[1] text-white">Supercharge your business with Razorpay</h1>
+                <div class="w-6 h-1 bg-green-300 mb-5"></div>
+                <p class="w-[430px] text-white">Sign up now to experience the future of payments and offer your customers the best checkout experience.</p>
+                <ul class="flex flex-wrap gap-x-8 gap-y-2 text-white">
+                    <li class="flex gap-1">
+                        <i data-feather="check" class="text-greenLight"></i>
+                        Quick Onboarding
+                    </li>
+                    <li class="flex gap-1">
+                        <i data-feather="check" class="text-greenLight"></i>
+                        
+                        Access to entire product suite
+                    </li>
+                    <li class="flex gap-1">
+                        <i data-feather="check" class="text-greenLight"></i>
+
+                        API access
+                    </li>
+                    <li class="flex gap-1">
+                        <i data-feather="check" class="text-greenLight"></i>
+                        24x7 support
+                    </li>
+                </ul>
+                <button class="bg-white text-blue-500 py-2 px-5 flex gap-2 rounded-sm border-2 hover:text-blue-600 transition-all duration-200 font-bold">
+                    Sign up
+                    <img src="./images/right.png" height="8px" width="13px"/>
+                </button>
+            </div>
+            <!-- right -->
+            <div class="pt-10">
+                <img src="./images/cta-laptop-transparent.png" alt="laptop" >
+            </div>
+        </div>
+     </section>
+
+
+    <!-- FOOTER -->
+     <footer class="flex w-full min-h-[1000px] bg-blue-100">
+        <div class="flex relative max-w-[1500px] mx-auto pt-12 gap-4">
+            <div class="w-[300px] flex flex-col gap-5 pr-16">
+                <a href="/" class="cursor-pointer">
+                    <img src="./images/razorpay-logo-transparent.png" alt="logo" width="125px" height="30px"/>
+                </a>
+                <p class="opacity-35 font-bold">Razorpay is the only payments solution in India that allows businesses to accept, process and disburse payments with its product suite. It gives you access to all payment modes including credit card, debit card, netbanking, UPI and popular wallets including JioMoney, Mobikwik, Airtel Money, FreeCharge, Ola Money and PayZapp.</p>
+                <p class="opacity-35 font-bold">RazorpayX supercharges your business banking experience, bringing effectiveness, efficiency, and excellence to all financial processes. With RazorpayX, businesses can get access to fully-functional current accounts, supercharge their payouts and automate payroll compliance.</p>
+                <p class="opacity-35 font-bold">Manage your marketplace, automate bank transfers, collect recurring payments, share invoices with customers and avail working capital loans - all from a single platform. Fast forward your business with Razorpay.</p>
+                <p class="opacity-35 font-bold text-sm">Disclaimer: The RazorpayX powered Current Account and VISA corporate credit card are provided by RBI licensed banks. Your RazorpayX powered account is provided by our partner bank, in accordance with RBI regulations. RazorpayX itself is not a bank and doesn't hold or claim to hold a banking license.</p>
+                <h3 class="font-bold text-xl">SUBSCRIBE TO OUR NEWSLETTER</h3>
+                <div class="h-10 w-72 bg-white flex justify-evenly rounded-sm border">
+                    <input type="email" name="emailid" id="emailIDs" placeholder="Your email address">
+                    <button class=" text-blue-500 flex gap-2 hover:text-blue-600 transition-all duration-200 font-bold  items-center">
+                        Subscribe
+                        <i data-feather="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+                <div class="flex gap-2 mt-4">
+                    <img src="./images/badge-pci-dss.png" alt="iso" class="h-10"> 
+                    <img src="./images/badge-iso-27001.png" alt="iso2" class="h-14" >
+                </div>
+            </div>
+            <div class="w-[150px] flex flex-col gap-2">
+                <div>
+                    <ul>
+                        <li class="font-bold">BANKING PLUS</li>
+                        <li>
+                            <a href="#" class="text-lightBlue font-bold">RazorpayX</a>
+                        </li>
+                        <li>
+                            <a href="">Current Accounts</a>
+                        </li>
+                                                <li>
+                            <a href="">RazorpayX</a>
+                        </li>
+                                                <li>
+                            <a href="">RazorpayX</a>
+                        </li>
+                                                <li>
+                            <a href="">RazorpayX</a>
+                        </li>
+                                                <li>
+                            <a href="">RazorpayX</a>
+                        </li>
+                        <li></li>
+                        <li>Payouts</li>
+                        <li>Payout Links</li>
+                        <li>Corporate Credit Card</li>
+                        <li>
+                            <span>View Live Demo</span>
+                            <div>NEW</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-[150px] flex flex-col gap-2"></div>
+            <div class="w-[150px] flex flex-col gap-2"></div>
+        </div>
+     </footer>
 
     </div>
 
